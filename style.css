@@ -1,0 +1,52 @@
+body{
+	background-color: #26408B;
+	font-size: 20px;
+	line-height: 1.2;
+	letter-spacing: 2px;
+
+.round{
+	width:150px;
+	height: 150px;
+	border-radius: 50%;
+}
+h1{
+	color: #26408B;
+	 font-family: "DM Serif Text", serif;
+     font-weight: 400;
+     font-style: bold
+}  	
+
+	h2{
+	color: darkblue;
+	font-family: "TASA Orbiter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+ }  
+
+ h3{
+	color: white;
+	font-weight: bolder;
+	font-family: "DM Serif Text", serif;
+    font-weight: 400;
+    font-style: bold
+}
+
+ a {
+	text-decoration: none;
+	color: midnightblue;
+	background-color: white;
+	font-size: 20px;
+} 
+div {
+	background-color: #A6CFD5;
+	width: 600px;
+	height: 700	px;
+	padding: 30px;
+	margin:20px;
+	border-radius: 20px;
+}
+.networklogo{
+	width: 35px;
+	height: 35px;
+}
